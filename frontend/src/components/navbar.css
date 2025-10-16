@@ -1,0 +1,48 @@
+.navbar {
+  background: linear-gradient(90deg, #2c0340, #4b0082);
+  color: #f0f0f5;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  border-radius: 0 0 12px 12px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.navbar h2:hover {
+  color: #9b5de5;
+}
+
+.navbar a,
+.navbar button {
+  color: #f0f0f5;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background 0.2s ease, color 0.2s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.navbar a:hover,
+.navbar button:hover {
+  background: rgba(255,255,255,0.15);
+  color: #e0c3fc;
+}
+
+.navbar div {
+  display: flex;
+  align-items: center;
+}
